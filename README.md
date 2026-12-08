@@ -1,16 +1,16 @@
-\# NOVARA
+# NOVARA
 
 
 
-\*\*Ein gemeinsames Weltraumfabrik-Projekt\*\*
+**Ein gemeinsames Weltraumfabrik-Projekt**
 
 
 
-\## Über das Projekt
+## Über das Projekt
 
 
 
-NOVARA ist ein gemeinsames Aufbau- und Planungsprojekt innerhalb des Spiels \*Main Sequence\*.
+NOVARA ist ein gemeinsames Aufbau- und Planungsprojekt innerhalb des Spiels *Main Sequence*.
 
 
 
@@ -18,23 +18,23 @@ Unser Ziel ist der schrittweise Aufbau einer leistungsfähigen Weltraumfabrik. D
 
 
 
-\## Projektziele
+## Projektziele
 
 
 
-\- Aufbau einer umfangreichen Weltraumfabrik
+- Aufbau einer umfangreichen Weltraumfabrik
 
-\- Planung effizienter Produktionsketten
+- Planung effizienter Produktionsketten
 
-\- Erforschung und Nutzung neuer Technologien
+- Erforschung und Nutzung neuer Technologien
 
-\- Optimierung von Ressourcen und Produktionsabläufen
+- Optimierung von Ressourcen und Produktionsabläufen
 
-\- Ausbau und Automatisierung der industriellen Infrastruktur
+- Ausbau und Automatisierung der industriellen Infrastruktur
 
 
 
-\## Projektorganisation
+## Projektorganisation
 
 
 
@@ -50,17 +50,17 @@ Die Dokumentation wird während des gesamten Projektverlaufs kontinuierlich erwe
 
 
 
-\## Projektstatus
+## Projektstatus
 
 
 
-\*\*Status:\*\* Projektstart
+**Status:** Projektstart
 
 
 
-\*\*Spiel:\*\* Main Sequence
+**Spiel:** Main Sequence
 
 
 
-\*\*Projektname:\*\* NOVARA
+**Projektname:** NOVARA
 
